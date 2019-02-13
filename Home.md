@@ -1,4 +1,5 @@
 Welcome to the Suicide-Rate-PSTAT135 wiki!
+https://www.kaggle.com/russellyates88/suicide-rates-overview-1985-to-2016
 
 Abstract
 Introduction
@@ -20,6 +21,10 @@ ii. Data summary: explain the target (response) variable, the predictors, sampli
 iii. Variable transformations and preprocessing
 
 iv. Models constructed (or planned to be constructed)
+
+Clustering:
+- by categorical attributes
+
 
 v. Model performance
 
