@@ -3,7 +3,12 @@ https://www.kaggle.com/russellyates88/suicide-rates-overview-1985-to-2016
 
 Abstract
 Introduction
+EDA: Trend from 1985 to 2016
+
 Data and Methods
+1. Clustering: K-mean Country & Age 
+2. Random Forest: Regression 
+
 Results
 Conclusion
 
